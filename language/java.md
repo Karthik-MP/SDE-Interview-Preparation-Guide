@@ -5,14 +5,14 @@
 ### Q1: How does HashMap.get() work internally?
 
 - **Category**: Java Collections / Hashing
-- **Difficulty**: Intermediate
+- **Difficulty**: Advanced
 
 #### Key Answer / Explanation
 
 `HashMap.get(Object key)` retrieves a value associated with a key in `O(1)` average time complexity. The internal step-by-step process is as follows:
 
 1. **Null Check & Hash Code Calculation**:
-   - If key is `null`, it returns the value stored at index `0`.
+   - If the key is `null`, its hash is assigned as `0`. The map then searches for a node with a `null` key within the bucket at index `0`.
    - Otherwise, it computes the hash value using the helper `hash(key)` function (which applies a bit-shift XOR `key.hashCode() ^ (h >>> 16)` to minimize hash collisions).
 
 2. **Calculate Bucket Index**:
@@ -31,7 +31,7 @@
 
 ---
 
-### Q2: Explain the equals() and hashCode() contract.
+### Q2: Explain the equals() and hashCode() contract.  ✅
 
 - **Category**: Java Core / Object Methods
 - **Difficulty**: Basic

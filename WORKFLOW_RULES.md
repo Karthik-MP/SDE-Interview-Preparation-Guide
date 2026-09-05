@@ -45,12 +45,12 @@ When questions are provided (whether mixed or topic-specific), categorize them i
 
 ## 4. Question Entry Formatting Standard
 
-Every question entry added to a markdown file must strictly follow this format:
+**Mandatory Parameters Rule:** You must make sure to include the `Category` and `Difficulty` parameters for **all** questions. Every question entry added to a markdown file must strictly follow this format:
 
 ```markdown
 ### Q{N}: {Question Text}
 
-- **Category**: {Sub-topic / Domain}
+- **Category**: {Sub-topic / Domain} (e.g., Java Collections / Hashing)
 - **Difficulty**: {Basic / Intermediate / Advanced}
 
 #### Key Answer / Explanation
